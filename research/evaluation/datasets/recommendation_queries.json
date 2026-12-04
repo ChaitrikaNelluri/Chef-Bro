@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "description": "Hand-labelled offline queries over the seed catalogue (14 recipes). Grades: 2 = ideal given the basket and constraints, 1 = acceptable, 0/absent = unsuitable.",
+    "labelled_by": "author (single annotator)",
+    "catalogue_size": 14,
+    "queries": 10,
+    "limitation": "Small, author-labelled set. It is a sanity check on the ranking weights, not a benchmark against published recommenders."
+  },
+  "queries": [
+    {
+      "id": "q1",
+      "text": "rice, egg, tomato, onion, garlic; dinner in 30 minutes",
+      "basket": ["rice", "egg", "tomato", "onion", "garlic"],
+      "meal_type": "dinner",
+      "max_minutes": 30,
+      "grades": {"Tomato Egg Fried Rice": 2, "Lemon Rice": 1, "Masala Omelette": 1}
+    },
+    {
+      "id": "q2",
+      "text": "chickpeas, tomato, onion, garlic, spinach; lunch",
+      "basket": ["chickpeas", "tomato", "onion", "garlic", "spinach"],
+      "meal_type": "lunch",
+      "max_minutes": 40,
+      "grades": {"Chana Masala": 2, "Spinach Chickpea Curry": 2, "Dal Tadka": 1}
+    },
+    {
+      "id": "q3",
+      "text": "potato, carrot, zucchini, bell pepper, chickpeas; dinner",
+      "basket": ["potato", "carrot", "zucchini", "bell pepper", "chickpeas"],
+      "meal_type": "dinner",
+      "max_minutes": 60,
+      "grades": {"Roasted Vegetable Traybake": 2, "Chana Masala": 1}
+    },
+    {
+      "id": "q4",
+      "text": "pasta, mushroom, garlic; quick dinner",
+      "basket": ["pasta", "mushroom", "garlic"],
+      "meal_type": "dinner",
+      "max_minutes": 30,
+      "grades": {"Garlic Mushroom Pasta": 2, "Peanut Sesame Noodles": 1}
+    },
+    {
+      "id": "q5",
+      "text": "banana, oats, egg, milk; breakfast",
+      "basket": ["banana", "oats", "egg", "milk"],
+      "meal_type": "breakfast",
+      "max_minutes": 20,
+      "grades": {"Banana Oat Pancakes": 2, "Vegetable Oats Upma": 1}
+    },
+    {
+      "id": "q6",
+      "text": "cucumber, tomato, lemon, onion; snack",
+      "basket": ["cucumber", "tomato", "lemon", "onion"],
+      "meal_type": "snack",
+      "max_minutes": 15,
+      "grades": {"Cucumber Tomato Salad": 2, "Masala Omelette": 1}
+    },
+    {
+      "id": "q7",
+      "text": "paneer, tomato, cashew, butter; dinner",
+      "basket": ["paneer", "tomato", "cashew", "butter"],
+      "meal_type": "dinner",
+      "max_minutes": 40,
+      "grades": {"Paneer Butter Masala": 2, "Chana Masala": 1}
+    },
+    {
+      "id": "q8",
+      "text": "chicken breast, spinach, cucumber, yogurt; high-protein lunch",
+      "basket": ["chicken breast", "spinach", "cucumber", "yogurt"],
+      "meal_type": "lunch",
+      "max_minutes": 30,
+      "grades": {"Grilled Chicken Salad with Yogurt Dressing": 2, "Cucumber Tomato Salad": 1}
+    },
+    {
+      "id": "q9",
+      "text": "lentils, tomato, garlic, ghee; dinner",
+      "basket": ["lentils", "tomato", "garlic", "ghee"],
+      "meal_type": "dinner",
+      "max_minutes": 35,
+      "grades": {"Dal Tadka": 2, "Chana Masala": 1}
+    },
+    {
+      "id": "q10",
+      "text": "rice, lemon, peanut; lunch",
+      "basket": ["rice", "lemon", "peanut"],
+      "meal_type": "lunch",
+      "max_minutes": 25,
+      "grades": {"Lemon Rice": 2, "Tomato Egg Fried Rice": 1}
+    }
+  ]
+}

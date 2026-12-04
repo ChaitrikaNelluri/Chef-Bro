@@ -1,0 +1,27 @@
+{
+  "name": "chef-bro",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chef Bro - AI personal chef, smart kitchen and nutrition assistant (monorepo)",
+  "workspaces": [
+    "apps/web",
+    "apps/mobile",
+    "packages/shared-types",
+    "packages/api-client"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace @chefbro/web",
+    "dev:mobile": "npm run start --workspace @chefbro/mobile",
+    "build:web": "npm run build --workspace @chefbro/web",
+    "lint:web": "npm run lint --workspace @chefbro/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test:web": "npm run test --workspace @chefbro/web"
+  },
+  "overrides": {
+    "@types/react": "19.0.14",
+    "@types/react-dom": "19.0.4"
+  }
+}

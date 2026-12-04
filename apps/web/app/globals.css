@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --forest: #173b32;
+    --forest-deep: #102b25;
+    --cream: #fff7e9;
+    --ivory: #f8f5ed;
+    --accent: #f28c45;
+    --gold: #f4c76b;
+    --ink: #252a28;
+    --muted: #6f7672;
+    --line: #e4decd;
+    --radius: 1rem;
+  }
+
+  * {
+    @apply border-line;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivory text-ink font-sans antialiased;
+    background-image: radial-gradient(
+      80rem 40rem at 110% -10%,
+      rgba(244, 199, 107, 0.18),
+      transparent 60%
+    );
+    background-repeat: no-repeat;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight text-forest-deep;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-ivory;
+  }
+
+  ::selection {
+    background: rgba(242, 140, 69, 0.28);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-line;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer components {
+  .surface {
+    @apply rounded-2xl border border-line bg-white shadow-card;
+  }
+
+  .surface-muted {
+    @apply rounded-2xl border border-line/70 bg-cream/70;
+  }
+
+  .eyebrow {
+    @apply text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-muted;
+  }
+
+  .prose-chef p {
+    @apply leading-relaxed;
+  }
+
+  .prose-chef p + p {
+    @apply mt-3;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-medium text-forest-deep;
+  }
+
+  .skeleton {
+    @apply relative overflow-hidden rounded-lg bg-line/50;
+  }
+  .skeleton::after {
+    content: "";
+    @apply absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/70 to-transparent;
+    animation: shimmer 1.6s infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

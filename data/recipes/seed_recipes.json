@@ -1,0 +1,450 @@
+{
+  "meta": {
+    "license": "Original recipes written for Chef Bro. No third-party recipe text is reproduced.",
+    "notes": "Quantities are for the stated servings. grams are computed at seed time from the unit table, then nutrition is calculated from data/nutrition/foods.json."
+  },
+  "recipes": [
+    {
+      "name": "Tomato Egg Fried Rice",
+      "cuisine": "indo-chinese",
+      "description": "The 15-minute dinner that saves a fridge raid: fluffy eggs, jammy tomatoes and yesterday's rice.",
+      "meal_types": ["lunch", "dinner"],
+      "diet_tags": ["vegetarian", "high-protein"],
+      "prep_minutes": 8,
+      "cook_minutes": 10,
+      "difficulty": "easy",
+      "servings": 2,
+      "allergens": ["egg", "soy"],
+      "estimated_cost_per_serving": 55,
+      "storage": "Refrigerate within 1 hour in a sealed box for up to 24 hours (cooked rice rule). Reheat until piping hot, once only.",
+      "ingredients": [
+        {"name": "rice", "quantity": 400, "unit": "g"},
+        {"name": "egg", "quantity": 3, "unit": "piece"},
+        {"name": "tomato", "quantity": 2, "unit": "piece"},
+        {"name": "onion", "quantity": 0.5, "unit": "piece"},
+        {"name": "garlic", "quantity": 3, "unit": "clove"},
+        {"name": "vegetable oil", "quantity": 2, "unit": "tbsp"},
+        {"name": "soy sauce", "quantity": 1, "unit": "tbsp"},
+        {"name": "green chilli", "quantity": 1, "unit": "piece"},
+        {"name": "coriander", "quantity": 2, "unit": "tbsp"},
+        {"name": "salt", "quantity": 0.5, "unit": "tsp"}
+      ],
+      "steps": [
+        {"text": "Break up cold cooked rice with wet hands so no clumps remain. Cold rice fries; hot rice steams.", "duration_seconds": 60},
+        {"text": "Whisk the eggs with a pinch of salt. Heat 1 tbsp oil in a wide pan over medium-high until it shimmers, pour in the eggs and scramble softly for 45 seconds, then tip onto a plate.", "duration_seconds": 90, "tip": "Under-cook the eggs slightly; they finish in the rice."},
+        {"text": "Add the remaining oil, then onion and green chilli. Sauté 2 minutes until the onion edges turn translucent.", "duration_seconds": 120},
+        {"text": "Add garlic and tomatoes with a pinch of salt. Cook 4 minutes, pressing the tomatoes until they collapse into a jammy sauce.", "duration_seconds": 240},
+        {"text": "Add the rice and soy sauce. Toss over high heat for 3 minutes, breaking up any clumps, until every grain is coated.", "duration_seconds": 180},
+        {"text": "Fold the eggs back in, taste, adjust salt, finish with coriander and serve immediately.", "duration_seconds": 45}
+      ]
+    },
+    {
+      "name": "Masala Omelette",
+      "cuisine": "indian",
+      "description": "A four-minute breakfast with onion, chilli and coriander folded through soft eggs.",
+      "meal_types": ["breakfast"],
+      "diet_tags": ["vegetarian", "gluten-free", "high-protein", "quick"],
+      "prep_minutes": 3,
+      "cook_minutes": 5,
+      "difficulty": "easy",
+      "servings": 1,
+      "allergens": ["egg"],
+      "estimated_cost_per_serving": 30,
+      "storage": "Best eaten fresh. Refrigerate leftovers up to 1 day and reheat thoroughly.",
+      "ingredients": [
+        {"name": "egg", "quantity": 2, "unit": "piece"},
+        {"name": "onion", "quantity": 0.25, "unit": "piece"},
+        {"name": "tomato", "quantity": 0.5, "unit": "piece"},
+        {"name": "green chilli", "quantity": 0.5, "unit": "piece"},
+        {"name": "coriander", "quantity": 1, "unit": "tbsp"},
+        {"name": "turmeric", "quantity": 0.25, "unit": "tsp"},
+        {"name": "vegetable oil", "quantity": 1, "unit": "tsp"},
+        {"name": "salt", "quantity": 0.25, "unit": "tsp"}
+      ],
+      "steps": [
+        {"text": "Whisk the eggs with turmeric and salt until uniform — no streaks of white.", "duration_seconds": 45},
+        {"text": "Stir in the finely chopped onion, tomato, chilli and coriander.", "duration_seconds": 45},
+        {"text": "Heat oil in a small non-stick pan over medium. Pour in the mixture and let it set for 60 seconds without stirring.", "duration_seconds": 60},
+        {"text": "Fold in half when the base is golden and the top is just set, then slide out. Serve hot.", "duration_seconds": 60}
+      ]
+    },
+    {
+      "name": "Vegetable Oats Upma",
+      "cuisine": "indian",
+      "description": "Savoury oats with carrots, peas and a cumin-ghee tempering — fibre-heavy and ready before your coffee cools.",
+      "meal_types": ["breakfast"],
+      "diet_tags": ["vegetarian", "high-fiber", "quick"],
+      "prep_minutes": 5,
+      "cook_minutes": 12,
+      "difficulty": "easy",
+      "servings": 2,
+      "allergens": ["milk"],
+      "estimated_cost_per_serving": 35,
+      "storage": "Refrigerate up to 2 days. Reheat with a splash of water so it loosens.",
+      "ingredients": [
+        {"name": "oats", "quantity": 1, "unit": "cup"},
+        {"name": "carrot", "quantity": 1, "unit": "piece"},
+        {"name": "green peas", "quantity": 0.5, "unit": "cup"},
+        {"name": "onion", "quantity": 1, "unit": "piece"},
+        {"name": "green chilli", "quantity": 1, "unit": "piece"},
+        {"name": "ginger", "quantity": 1, "unit": "tsp"},
+        {"name": "cumin", "quantity": 1, "unit": "tsp"},
+        {"name": "ghee", "quantity": 1, "unit": "tbsp"},
+        {"name": "salt", "quantity": 0.5, "unit": "tsp"},
+        {"name": "coriander", "quantity": 2, "unit": "tbsp"}
+      ],
+      "steps": [
+        {"text": "Dry-toast the oats in a wide pan for 3 minutes until they smell nutty. Tip out.", "duration_seconds": 180, "tip": "Toasting keeps the oats separate instead of gluey."},
+        {"text": "Heat ghee, add cumin and let it sizzle 15 seconds, then add onion, ginger and chilli. Cook 3 minutes.", "duration_seconds": 200},
+        {"text": "Add carrot and peas with 100 ml water. Cover and cook 3 minutes until just tender.", "duration_seconds": 180},
+        {"text": "Stir in the oats and salt, add 350 ml hot water, and cook 3 minutes until absorbed, stirring once.", "duration_seconds": 200},
+        {"text": "Rest 1 minute off heat, fluff with a fork, finish with coriander and a squeeze of lemon.", "duration_seconds": 60}
+      ]
+    },
+    {
+      "name": "Paneer Butter Masala",
+      "cuisine": "indian",
+      "description": "Restaurant-style creamy tomato gravy without the sugar overload. Rich, so portion it with rice or roti and a salad.",
+      "meal_types": ["dinner"],
+      "diet_tags": ["vegetarian", "gluten-free"],
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "difficulty": "medium",
+      "servings": 3,
+      "allergens": ["milk", "cashew"],
+      "estimated_cost_per_serving": 95,
+      "storage": "Refrigerate up to 3 days. Reheat gently; do not boil hard or the cream splits.",
+      "ingredients": [
+        {"name": "paneer", "quantity": 250, "unit": "g"},
+        {"name": "tomato", "quantity": 5, "unit": "piece"},
+        {"name": "onion", "quantity": 1, "unit": "piece"},
+        {"name": "cashew", "quantity": 20, "unit": "g"},
+        {"name": "garlic", "quantity": 4, "unit": "clove"},
+        {"name": "ginger", "quantity": 1, "unit": "tsp"},
+        {"name": "butter", "quantity": 2, "unit": "tbsp"},
+        {"name": "milk", "quantity": 100, "unit": "ml"},
+        {"name": "turmeric", "quantity": 0.5, "unit": "tsp"},
+        {"name": "salt", "quantity": 1, "unit": "tsp"},
+        {"name": "coriander", "quantity": 2, "unit": "tbsp"}
+      ],
+      "steps": [
+        {"text": "Simmer tomato, onion, cashew, garlic and ginger with 150 ml water for 12 minutes until everything slumps.", "duration_seconds": 720},
+        {"text": "Cool for 5 minutes, then blend to a completely smooth purée. Strain if you want a silky finish.", "duration_seconds": 300, "tip": "Blending hot liquid can spit — vent the lid."},
+        {"text": "Melt butter in the same pan, add turmeric for 10 seconds, then the purée. Cook 6 minutes until it darkens and oil beads at the edges.", "duration_seconds": 360},
+        {"text": "Stir in milk and salt, simmer 2 minutes, then add paneer cubes and warm through for 3 minutes.", "duration_seconds": 300},
+        {"text": "Rest 5 minutes off heat, finish with coriander, and serve.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "name": "Chana Masala",
+      "cuisine": "indian",
+      "description": "Chickpeas in a tangy onion-tomato masala. Cheap, filling and better the next day.",
+      "meal_types": ["lunch", "dinner"],
+      "diet_tags": ["vegan", "vegetarian", "gluten-free", "high-fiber"],
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "difficulty": "easy",
+      "servings": 3,
+      "allergens": [],
+      "estimated_cost_per_serving": 40,
+      "storage": "Refrigerate 3 days or freeze 2 months. Reheat to a simmer.",
+      "ingredients": [
+        {"name": "chickpeas", "quantity": 2, "unit": "cup"},
+        {"name": "onion", "quantity": 1, "unit": "piece"},
+        {"name": "tomato", "quantity": 3, "unit": "piece"},
+        {"name": "tomato paste", "quantity": 1, "unit": "tbsp"},
+        {"name": "garlic", "quantity": 4, "unit": "clove"},
+        {"name": "ginger", "quantity": 1, "unit": "tsp"},
+        {"name": "cumin", "quantity": 1, "unit": "tsp"},
+        {"name": "turmeric", "quantity": 0.5, "unit": "tsp"},
+        {"name": "vegetable oil", "quantity": 1.5, "unit": "tbsp"},
+        {"name": "lemon", "quantity": 0.5, "unit": "piece"},
+        {"name": "salt", "quantity": 1, "unit": "tsp"},
+        {"name": "coriander", "quantity": 3, "unit": "tbsp"}
+      ],
+      "steps": [
+        {"text": "Fry cumin in oil for 15 seconds, add onion and cook 6 minutes until deep golden — this is where the body of the dish comes from.", "duration_seconds": 380},
+        {"text": "Add garlic and ginger, cook 1 minute, then tomatoes, tomato paste, turmeric and salt. Cook 8 minutes until the masala thickens and darkens.", "duration_seconds": 540},
+        {"text": "Stir in chickpeas with 250 ml water. Simmer 10 minutes, mashing a few chickpeas against the pan to thicken the gravy.", "duration_seconds": 660},
+        {"text": "Finish with lemon juice and coriander. Taste for salt and tang before serving.", "duration_seconds": 60}
+      ]
+    },
+    {
+      "name": "Dal Tadka",
+      "cuisine": "indian",
+      "description": "Soft red lentils finished with a sizzling cumin-garlic tempering. The most forgiving protein in the kitchen.",
+      "meal_types": ["lunch", "dinner"],
+      "diet_tags": ["vegan", "vegetarian", "gluten-free", "high-protein"],
+      "prep_minutes": 5,
+      "cook_minutes": 22,
+      "difficulty": "easy",
+      "servings": 3,
+      "allergens": [],
+      "estimated_cost_per_serving": 28,
+      "storage": "Refrigerate 3 days; it thickens, so loosen with hot water. Freezes well.",
+      "ingredients": [
+        {"name": "lentils", "quantity": 1, "unit": "cup"},
+        {"name": "tomato", "quantity": 1, "unit": "piece"},
+        {"name": "onion", "quantity": 0.5, "unit": "piece"},
+        {"name": "garlic", "quantity": 4, "unit": "clove"},
+        {"name": "ginger", "quantity": 1, "unit": "tsp"},
+        {"name": "turmeric", "quantity": 0.5, "unit": "tsp"},
+        {"name": "cumin", "quantity": 1, "unit": "tsp"},
+        {"name": "ghee", "quantity": 1, "unit": "tbsp"},
+        {"name": "green chilli", "quantity": 1, "unit": "piece"},
+        {"name": "salt", "quantity": 1, "unit": "tsp"},
+        {"name": "coriander", "quantity": 2, "unit": "tbsp"}
+      ],
+      "steps": [
+        {"text": "Rinse the lentils until the water runs clear. Simmer with 750 ml water, turmeric and half the salt for 18 minutes until soft and porridge-like.", "duration_seconds": 1080, "tip": "Salt early is fine for lentils; they are not beans."},
+        {"text": "Add tomato and simmer 3 more minutes, then mash lightly against the side of the pot.", "duration_seconds": 180},
+        {"text": "For the tadka: heat ghee, add cumin, let it sizzle, then garlic, ginger, chilli and onion. Fry 3 minutes until fragrant and golden.", "duration_seconds": 200},
+        {"text": "Pour the tadka into the dal (careful, it spits), stir, add remaining salt, rest 2 minutes and finish with coriander.", "duration_seconds": 120}
+      ]
+    },
+    {
+      "name": "Lemon Rice",
+      "cuisine": "south-indian",
+      "description": "Bright, turmeric-yellow rice with peanuts and curry aroma. Perfect for a lunchbox.",
+      "meal_types": ["lunch"],
+      "diet_tags": ["vegan", "vegetarian", "gluten-free"],
+      "prep_minutes": 8,
+      "cook_minutes": 12,
+      "difficulty": "easy",
+      "servings": 2,
+      "allergens": ["peanut"],
+      "estimated_cost_per_serving": 25,
+      "storage": "Refrigerate up to 2 days. Eat cold or reheat once until hot.",
+      "ingredients": [
+        {"name": "rice", "quantity": 350, "unit": "g"},
+        {"name": "lemon", "quantity": 1, "unit": "piece"},
+        {"name": "peanut", "quantity": 2, "unit": "tbsp"},
+        {"name": "green chilli", "quantity": 1, "unit": "piece"},
+        {"name": "turmeric", "quantity": 0.5, "unit": "tsp"},
+        {"name": "vegetable oil", "quantity": 1.5, "unit": "tbsp"},
+        {"name": "salt", "quantity": 0.5, "unit": "tsp"},
+        {"name": "coriander", "quantity": 2, "unit": "tbsp"}
+      ],
+      "steps": [
+        {"text": "Cook the rice and spread it on a plate to cool so the grains stay separate.", "duration_seconds": 600},
+        {"text": "Toast the peanuts in 1 tsp oil until they smell roasted, then set aside.", "duration_seconds": 180},
+        {"text": "Heat the rest of the oil, add chilli, turmeric and salt for 20 seconds, then fold in the rice over low heat for 2 minutes.", "duration_seconds": 150},
+        {"text": "Off the heat, add lemon juice and peanuts, toss, and finish with coriander.", "duration_seconds": 60, "tip": "Add lemon off the heat — boiling it turns it bitter."}
+      ]
+    },
+    {
+      "name": "Grilled Chicken Salad with Yogurt Dressing",
+      "cuisine": "global",
+      "description": "High-protein lunch that actually fills you: charred chicken, crunchy vegetables, tangy yogurt dressing.",
+      "meal_types": ["lunch", "dinner"],
+      "diet_tags": ["gluten-free", "high-protein"],
+      "prep_minutes": 10,
+      "cook_minutes": 14,
+      "difficulty": "easy",
+      "servings": 2,
+      "allergens": ["milk"],
+      "estimated_cost_per_serving": 120,
+      "storage": "Keep dressing separate; assembled salad keeps 1 day refrigerated.",
+      "ingredients": [
+        {"name": "chicken breast", "quantity": 350, "unit": "g"},
+        {"name": "yogurt", "quantity": 4, "unit": "tbsp"},
+        {"name": "lemon", "quantity": 0.5, "unit": "piece"},
+        {"name": "olive oil", "quantity": 1.5, "unit": "tbsp"},
+        {"name": "cucumber", "quantity": 1, "unit": "piece"},
+        {"name": "tomato", "quantity": 2, "unit": "piece"},
+        {"name": "spinach", "quantity": 2, "unit": "cup"},
+        {"name": "garlic", "quantity": 1, "unit": "clove"},
+        {"name": "salt", "quantity": 0.5, "unit": "tsp"},
+        {"name": "cumin", "quantity": 0.5, "unit": "tsp"}
+      ],
+      "steps": [
+        {"text": "Butterfly the chicken to an even thickness, rub with oil, salt, cumin and grated garlic.", "duration_seconds": 180},
+        {"text": "Heat a grill pan until smoking. Cook the chicken 6 minutes per side until the centre reaches 74 °C / 165 °F. Rest 5 minutes.", "duration_seconds": 720, "tip": "A thermometer beats guessing — 165 °F is the safety line."},
+        {"text": "Whisk yogurt with lemon juice, a pinch of salt and 1 tsp olive oil.", "duration_seconds": 90},
+        {"text": "Toss cucumber, tomato and spinach with the dressing base, slice the chicken and lay it on top.", "duration_seconds": 120}
+      ]
+    },
+    {
+      "name": "Peanut Sesame Noodles",
+      "cuisine": "asian",
+      "description": "Cold noodles in a peanut sauce that takes as long as the kettle. Contains peanuts — not suitable for nut allergies.",
+      "meal_types": ["lunch", "dinner"],
+      "diet_tags": ["vegetarian", "quick"],
+      "prep_minutes": 8,
+      "cook_minutes": 8,
+      "difficulty": "easy",
+      "servings": 2,
+      "allergens": ["peanut", "gluten", "soy", "sesame"],
+      "estimated_cost_per_serving": 60,
+      "storage": "Refrigerate up to 2 days; loosen with a splash of hot water before serving.",
+      "ingredients": [
+        {"name": "pasta", "quantity": 2, "unit": "cup"},
+        {"name": "peanut", "quantity": 3, "unit": "tbsp"},
+        {"name": "soy sauce", "quantity": 1, "unit": "tbsp"},
+        {"name": "honey", "quantity": 1, "unit": "tsp"},
+        {"name": "lemon", "quantity": 0.5, "unit": "piece"},
+        {"name": "garlic", "quantity": 2, "unit": "clove"},
+        {"name": "cucumber", "quantity": 0.5, "unit": "piece"},
+        {"name": "carrot", "quantity": 1, "unit": "piece"},
+        {"name": "vegetable oil", "quantity": 1, "unit": "tbsp"},
+        {"name": "salt", "quantity": 0.25, "unit": "tsp"}
+      ],
+      "steps": [
+        {"text": "Cook the noodles in well-salted water until just tender, then rinse under cold water and toss with a little oil.", "duration_seconds": 480},
+        {"text": "Blend or crush peanuts with soy sauce, honey, lemon juice, garlic and 3 tbsp hot water into a pourable sauce.", "duration_seconds": 120},
+        {"text": "Julienne the cucumber and carrot.", "duration_seconds": 180},
+        {"text": "Toss noodles with the sauce and vegetables. Taste: it should be salty, sour and a little sweet.", "duration_seconds": 90}
+      ]
+    },
+    {
+      "name": "Roasted Vegetable Traybake",
+      "cuisine": "mediterranean",
+      "description": "One tray, no babysitting. Chickpeas and vegetables caramelise while you do something else.",
+      "meal_types": ["dinner"],
+      "diet_tags": ["vegan", "vegetarian", "gluten-free", "high-fiber"],
+      "prep_minutes": 12,
+      "cook_minutes": 35,
+      "difficulty": "easy",
+      "servings": 3,
+      "allergens": [],
+      "estimated_cost_per_serving": 45,
+      "storage": "Refrigerate 3 days. Reheat at 180 °C for 8 minutes to bring the edges back.",
+      "ingredients": [
+        {"name": "potato", "quantity": 3, "unit": "piece"},
+        {"name": "carrot", "quantity": 2, "unit": "piece"},
+        {"name": "zucchini", "quantity": 1, "unit": "piece"},
+        {"name": "bell pepper", "quantity": 1, "unit": "piece"},
+        {"name": "onion", "quantity": 1, "unit": "piece"},
+        {"name": "chickpeas", "quantity": 1.5, "unit": "cup"},
+        {"name": "olive oil", "quantity": 3, "unit": "tbsp"},
+        {"name": "cumin", "quantity": 1, "unit": "tsp"},
+        {"name": "salt", "quantity": 1, "unit": "tsp"},
+        {"name": "lemon", "quantity": 0.5, "unit": "piece"}
+      ],
+      "steps": [
+        {"text": "Heat the oven to 220 °C / 425 °F. Cut all vegetables to a similar 2 cm size so they cook evenly.", "duration_seconds": 300},
+        {"text": "Toss everything including chickpeas with oil, cumin and salt on one large tray. Do not crowd it — steam is the enemy of browning.", "duration_seconds": 180},
+        {"text": "Roast 20 minutes, then turn everything with a spatula and roast 15 minutes more until the edges are dark and crisp.", "duration_seconds": 2100, "tip": "Two thirds of the way through is when you check for burning."},
+        {"text": "Squeeze lemon over the hot tray, taste for salt, and serve with yogurt or flatbread if you like.", "duration_seconds": 60}
+      ]
+    },
+    {
+      "name": "Banana Oat Pancakes",
+      "cuisine": "global",
+      "description": "Three-ingredient pancakes that use up a ripe banana. Naturally sweet, no refined sugar needed.",
+      "meal_types": ["breakfast"],
+      "diet_tags": ["vegetarian", "high-fiber"],
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "difficulty": "easy",
+      "servings": 2,
+      "allergens": ["egg", "milk", "gluten"],
+      "estimated_cost_per_serving": 40,
+      "storage": "Refrigerate 2 days and reheat in a toaster; they firm up when cold.",
+      "ingredients": [
+        {"name": "banana", "quantity": 2, "unit": "piece"},
+        {"name": "oats", "quantity": 1, "unit": "cup"},
+        {"name": "egg", "quantity": 2, "unit": "piece"},
+        {"name": "milk", "quantity": 100, "unit": "ml"},
+        {"name": "butter", "quantity": 1, "unit": "tsp"},
+        {"name": "salt", "quantity": 0.125, "unit": "tsp"}
+      ],
+      "steps": [
+        {"text": "Blend banana, oats, eggs, milk and salt for 30 seconds until smooth. Rest 5 minutes so the oats hydrate.", "duration_seconds": 300},
+        {"text": "Heat a non-stick pan over medium-low with a little butter. Ladle small pancakes — they are delicate.", "duration_seconds": 120},
+        {"text": "Cook 2 minutes until bubbles form and the edges set, flip, and cook 1 minute more.", "duration_seconds": 180},
+        {"text": "Stack and serve with fruit or yogurt. They are softer than flour pancakes by design.", "duration_seconds": 30}
+      ]
+    },
+    {
+      "name": "Spinach Chickpea Curry",
+      "cuisine": "indian",
+      "description": "Greens and chickpeas in a coconut-tomato gravy. Iron, fibre and protein in one pan.",
+      "meal_types": ["lunch", "dinner"],
+      "diet_tags": ["vegan", "vegetarian", "gluten-free", "high-fiber"],
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "difficulty": "easy",
+      "servings": 3,
+      "allergens": [],
+      "estimated_cost_per_serving": 50,
+      "storage": "Refrigerate 3 days. Spinach darkens but keeps its flavour.",
+      "ingredients": [
+        {"name": "chickpeas", "quantity": 2, "unit": "cup"},
+        {"name": "spinach", "quantity": 5, "unit": "cup"},
+        {"name": "tomato", "quantity": 3, "unit": "piece"},
+        {"name": "onion", "quantity": 1, "unit": "piece"},
+        {"name": "coconut milk", "quantity": 200, "unit": "ml"},
+        {"name": "garlic", "quantity": 3, "unit": "clove"},
+        {"name": "ginger", "quantity": 1, "unit": "tsp"},
+        {"name": "cumin", "quantity": 1, "unit": "tsp"},
+        {"name": "turmeric", "quantity": 0.5, "unit": "tsp"},
+        {"name": "vegetable oil", "quantity": 1, "unit": "tbsp"},
+        {"name": "salt", "quantity": 1, "unit": "tsp"}
+      ],
+      "steps": [
+        {"text": "Soften onion in oil for 5 minutes, add garlic, ginger and cumin, cook 1 minute.", "duration_seconds": 380},
+        {"text": "Add tomatoes, turmeric and salt. Cook 7 minutes until the masala looks thick and glossy.", "duration_seconds": 420},
+        {"text": "Add chickpeas and coconut milk, simmer 5 minutes.", "duration_seconds": 300},
+        {"text": "Stir in spinach in handfuls, letting each wilt before adding more, then cook 2 minutes and taste.", "duration_seconds": 180, "tip": "Adding spinach in batches stops it going slimy."}
+      ]
+    },
+    {
+      "name": "Cucumber Tomato Salad",
+      "cuisine": "global",
+      "description": "Crunchy, salty, sour — the side that makes a heavy curry feel lighter.",
+      "meal_types": ["snack", "lunch"],
+      "diet_tags": ["vegan", "vegetarian", "gluten-free", "quick"],
+      "prep_minutes": 6,
+      "cook_minutes": 0,
+      "difficulty": "easy",
+      "servings": 2,
+      "allergens": [],
+      "estimated_cost_per_serving": 20,
+      "storage": "Best fresh; salted cucumber releases water after an hour, so dress just before serving.",
+      "ingredients": [
+        {"name": "cucumber", "quantity": 1, "unit": "piece"},
+        {"name": "tomato", "quantity": 2, "unit": "piece"},
+        {"name": "onion", "quantity": 0.25, "unit": "piece"},
+        {"name": "lemon", "quantity": 0.5, "unit": "piece"},
+        {"name": "olive oil", "quantity": 1, "unit": "tbsp"},
+        {"name": "salt", "quantity": 0.25, "unit": "tsp"},
+        {"name": "coriander", "quantity": 2, "unit": "tbsp"}
+      ],
+      "steps": [
+        {"text": "Cut cucumber and tomato into rough chunks, onion into thin slices.", "duration_seconds": 180},
+        {"text": "Dress with lemon, oil and salt. Toss, rest 3 minutes, taste and adjust.", "duration_seconds": 120}
+      ]
+    },
+    {
+      "name": "Garlic Mushroom Pasta",
+      "cuisine": "italian",
+      "description": "Deeply savoury mushrooms, garlic and pasta water emulsified into a glossy sauce. No cream needed.",
+      "meal_types": ["dinner"],
+      "diet_tags": ["vegetarian"],
+      "prep_minutes": 8,
+      "cook_minutes": 15,
+      "difficulty": "medium",
+      "servings": 2,
+      "allergens": ["gluten"],
+      "estimated_cost_per_serving": 70,
+      "storage": "Refrigerate 2 days. Reheat with a splash of water in a pan, not a dry microwave.",
+      "ingredients": [
+        {"name": "pasta", "quantity": 2, "unit": "cup"},
+        {"name": "mushroom", "quantity": 250, "unit": "g"},
+        {"name": "garlic", "quantity": 5, "unit": "clove"},
+        {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+        {"name": "butter", "quantity": 1, "unit": "tbsp"},
+        {"name": "coriander", "quantity": 2, "unit": "tbsp"},
+        {"name": "salt", "quantity": 0.5, "unit": "tsp"},
+        {"name": "lemon", "quantity": 0.25, "unit": "piece"}
+      ],
+      "steps": [
+        {"text": "Boil the pasta in well-salted water. Save a mug of the cooking water before draining.", "duration_seconds": 540},
+        {"text": "Sear mushrooms in a hot dry pan for 3 minutes without stirring, then add oil and cook 3 more minutes until browned.", "duration_seconds": 380, "tip": "Searing dry first stops mushrooms steaming in their own water."},
+        {"text": "Add garlic and butter, cook 45 seconds until fragrant but not browned.", "duration_seconds": 60},
+        {"text": "Add pasta with a splash of pasta water, toss hard for 1 minute until the sauce coats every strand, then finish with lemon and coriander.", "duration_seconds": 90}
+      ]
+    }
+  ]
+}
