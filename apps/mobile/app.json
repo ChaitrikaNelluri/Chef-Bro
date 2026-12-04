@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Chef Bro",
+    "slug": "chef-bro",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "chefbro",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#173B32",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.chefbro.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Chef Bro uses the camera to identify ingredients in your kitchen.",
+        "NSPhotoLibraryUsageDescription": "Chef Bro reads a photo of your ingredients to suggest recipes."
+      }
+    },
+    "android": {
+      "package": "app.chefbro.mobile",
+      "permissions": [
+        "CAMERA",
+        "POST_NOTIFICATIONS"
+      ],
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#173B32"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#F28C45"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Chef Bro reads a photo of your ingredients to suggest recipes.",
+          "cameraPermission": "Chef Bro uses the camera to identify ingredients in your kitchen."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    },
+    "icon": "./assets/icon.png"
+  }
+}
