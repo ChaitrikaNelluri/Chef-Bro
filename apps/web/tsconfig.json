@@ -17,6 +17,7 @@
     "types": ["vitest/globals", "@testing-library/jest-dom"],
     "paths": {
       "@/*": ["./*"],
+      "@chefbro/api-client": ["../../packages/api-client/src/index.ts"],
       "@chefbro/shared-types": ["../../packages/shared-types/src/index.ts"]
     }
   },

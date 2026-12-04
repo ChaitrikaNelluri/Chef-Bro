@@ -4,6 +4,9 @@ const nextConfig: NextConfig = {
   output: "standalone",
   reactStrictMode: true,
   poweredByHeader: false,
+  // The workspace packages ship TypeScript source (their `exports` point at ./src/index.ts), so
+  // Next must compile them instead of externalizing them as prebuilt node_modules code.
+  transpilePackages: ["@chefbro/api-client", "@chefbro/shared-types"],
   images: {
     remotePatterns: [{ protocol: "https", hostname: "images.pexels.com" }],
   },
